@@ -1,0 +1,73 @@
+{
+  "type": "object",
+  "properties": {
+    "trip_id": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "flight",
+        "accommodation",
+        "bus",
+        "train",
+        "ferry",
+        "activity",
+        "transfer",
+        "other"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "start_datetime": {
+      "type": "string"
+    },
+    "end_datetime": {
+      "type": "string"
+    },
+    "location_name": {
+      "type": "string"
+    },
+    "location_address": {
+      "type": "string"
+    },
+    "location_lat": {
+      "type": "number"
+    },
+    "location_lng": {
+      "type": "number"
+    },
+    "confirmation_number": {
+      "type": "string"
+    },
+    "ticket_url": {
+      "type": "string"
+    },
+    "ticket_barcode": {
+      "type": "string"
+    },
+    "provider": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "order": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "upcoming",
+        "active",
+        "completed"
+      ]
+    }
+  },
+  "required": [],
+  "name": "ItineraryItem"
+}
